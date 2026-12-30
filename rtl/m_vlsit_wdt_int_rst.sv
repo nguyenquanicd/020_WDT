@@ -1,29 +1,9 @@
 `timescale 1ns/1ps
 
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 2026-10-10
-// Description     :
-//   - INTERRUPT AND RESET GENERATION LOGIC (wdogclk domain)
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version         Author           Description
-// 2026-10-10   1.0             Hoang            Initial creation
-// 2026-10-15   1.1             Hoang            Instance inside m_vlsit_wdt_core
-// 2026-11-07   1.2             Hoang            Timeout/reset logic enabled by
-//                                               i_cnt_en; i_inten gates the
-//                                               interrupt only. o_wdogres replaced
-//                                               by o_rst_set strobe, pulse is
-//                                               generated in m_vlsit_wdt_rst_pulse
-//------------------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_int_rst
+// Description : - INTERRUPT AND RESET GENERATION LOGIC (wdogclk domain)
 
 module m_vlsit_wdt_int_rst #(
     parameter int PARA_WD_DATA_WIDTH  = 32

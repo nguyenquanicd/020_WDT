@@ -9,7 +9,7 @@ README này dẫn tới các tài liệu đặc tả chính và giải thích ch
 ## Key specification documents / Tài liệu đặc tả chính
 
 - [VLSIT_WDT_HDS.md](VLSIT_WDT_HDS.md) — Primary Hardware Design Specification (HDS) describing architecture, interfaces, registers, and behavior. / Đặc tả thiết kế phần cứng (HDS) chính, mô tả kiến trúc, giao tiếp, thanh ghi và hành vi.
-- [LEGACY_CDC_WDT_Hardware_Design_Specification_v1.2.docx.pdf](LEGACY_CDC_WDT_Hardware_Design_Specification_v1.2.docx.pdf) — Detailed design specification and behavioral requirements. / Đặc tả thiết kế chi tiết và yêu cầu hành vi.
+- [WDT hardware design specification](VLSIT_WDT_HDS.md)
 
 ## CSR and register artifacts / Tài liệu CSR và thanh ghi
 

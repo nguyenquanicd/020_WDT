@@ -2,14 +2,14 @@
 <rect x="70" y="360" width="2460" height="2129" fill="#FFFFFF"/>
 <rect x="510" y="390" width="380" height="640" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
 <rect x="560" y="500" width="280" height="80" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<text x="700" y="536" text-anchor="middle">u_legacy_wdt_apb_err</text>
-<text x="700" y="558" text-anchor="middle">(m_legacy_wdt_apb_err)</text>
+<text x="700" y="536" text-anchor="middle">u_vlsit_wdt_apb_err</text>
+<text x="700" y="558" text-anchor="middle">(m_vlsit_wdt_apb_err)</text>
 <rect x="590" y="700" width="220" height="80" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<text x="700" y="736" text-anchor="middle">u_legacy_wdt_csr</text>
-<text x="700" y="758" text-anchor="middle">(m_legacy_wdt_csr)</text>
+<text x="700" y="736" text-anchor="middle">u_vlsit_wdt_csr</text>
+<text x="700" y="758" text-anchor="middle">(m_vlsit_wdt_csr)</text>
 <rect x="590" y="900" width="220" height="80" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<text x="700" y="936" text-anchor="middle">u_legacy_wdt_core</text>
-<text x="700" y="958" text-anchor="middle">(m_legacy_wdt_core)</text>
+<text x="700" y="936" text-anchor="middle">u_vlsit_wdt_core</text>
+<text x="700" y="958" text-anchor="middle">(m_vlsit_wdt_core)</text>
 <text x="425" y="681" text-anchor="middle">APBI</text>
 <text x="425" y="703" text-anchor="middle">APB request</text>
 <text x="385" y="791" text-anchor="middle">CR2</text>
@@ -23,7 +23,7 @@
 <text x="405" y="591" text-anchor="middle">CR1</text>
 <text x="405" y="613" text-anchor="middle">WDT clock/reset</text>
 <text x="868" y="431" text-anchor="end">WDT TOP</text>
-<text x="868" y="453" text-anchor="end">(m_legacy_wdt_top)</text>
+<text x="868" y="453" text-anchor="end">(m_vlsit_wdt_top)</text>
 <text x="733" y="612" text-anchor="middle">ERR</text>
 <text x="733" y="812" text-anchor="middle">CSR</text>
 <text x="104" y="2305" text-anchor="start" font-weight="bold">Legend</text>
@@ -46,37 +46,37 @@
 <rect x="2140" y="1400" width="360" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="2144" y="1425" text-anchor="start" font-weight="bold">Interfaces (mnemonics)</text>
 <rect x="100" y="1436" width="330" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="104" y="1472" text-anchor="start">m_legacy_wdt_top frame</text>
+<text x="104" y="1472" text-anchor="start">m_vlsit_wdt_top frame</text>
 <rect x="430" y="1436" width="1480" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="434" y="1472" text-anchor="start">Functional partition of the existing WDT top module.</text>
 <rect x="1910" y="1436" width="230" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="1914" y="1472" text-anchor="start">rtl/m_legacy_wdt_top.sv</text>
+<text x="1914" y="1472" text-anchor="start">rtl/m_vlsit_wdt_top.sv</text>
 <rect x="2140" y="1436" width="360" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="2144" y="1461" text-anchor="start">APBI, AERR, APBO, UNL, INT, RSTO,</text>
 <text x="2144" y="1483" text-anchor="start">CR1, CR2, CR3</text>
 <rect x="100" y="1494" width="330" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="104" y="1519" text-anchor="start">u_legacy_wdt_apb_err</text>
-<text x="104" y="1541" text-anchor="start">(m_legacy_wdt_apb_err)</text>
+<text x="104" y="1519" text-anchor="start">u_vlsit_wdt_apb_err</text>
+<text x="104" y="1541" text-anchor="start">(m_vlsit_wdt_apb_err)</text>
 <rect x="430" y="1494" width="1480" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="434" y="1530" text-anchor="start">Checks local APB address alignment/range and rejects unsupported RESDIV values.</text>
 <rect x="1910" y="1494" width="230" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="1914" y="1530" text-anchor="start">rtl/m_legacy_wdt_apb_err.sv</text>
+<text x="1914" y="1530" text-anchor="start">rtl/m_vlsit_wdt_apb_err.sv</text>
 <rect x="2140" y="1494" width="360" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="2144" y="1530" text-anchor="start">ERR, AERR, CR1</text>
 <rect x="100" y="1552" width="330" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="104" y="1577" text-anchor="start">u_legacy_wdt_csr (m_legacy_wdt_csr)</text>
+<text x="104" y="1577" text-anchor="start">u_vlsit_wdt_csr (m_vlsit_wdt_csr)</text>
 <rect x="430" y="1552" width="1480" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="434" y="1577" text-anchor="start">Captures APB transfers, synchronizes requests/acknowledgements, and holds WDT control/status registers.</text>
 <rect x="1910" y="1552" width="230" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="1914" y="1577" text-anchor="start">rtl/m_legacy_wdt_csr.sv</text>
+<text x="1914" y="1577" text-anchor="start">rtl/m_vlsit_wdt_csr.sv</text>
 <rect x="2140" y="1552" width="360" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="2144" y="1577" text-anchor="start">ERR, CSR, APBI, APBO, UNL, CR2</text>
 <rect x="100" y="1588" width="330" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="104" y="1613" text-anchor="start">u_legacy_wdt_core (m_legacy_wdt_core)</text>
+<text x="104" y="1613" text-anchor="start">u_vlsit_wdt_core (m_vlsit_wdt_core)</text>
 <rect x="430" y="1588" width="1480" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="434" y="1613" text-anchor="start">Counts down, records timeout state, raises interrupt and generates the reset pulse.</text>
 <rect x="1910" y="1588" width="230" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="1914" y="1613" text-anchor="start">rtl/m_legacy_wdt_core.sv</text>
+<text x="1914" y="1613" text-anchor="start">rtl/m_vlsit_wdt_core.sv</text>
 <rect x="2140" y="1588" width="360" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="2144" y="1613" text-anchor="start">CSR, INT, RSTO, CR3</text>
 <rect x="100" y="1664" width="2400" height="560" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
@@ -169,9 +169,9 @@
 <rect x="490" y="2080" width="110" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="494" y="2105" text-anchor="start">custom</text>
 <rect x="600" y="2080" width="470" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="604" y="2105" text-anchor="start">m_legacy_wdt_apb_err -&gt; m_legacy_wdt_csr</text>
+<text x="604" y="2105" text-anchor="start">m_vlsit_wdt_apb_err -&gt; m_vlsit_wdt_csr</text>
 <rect x="1070" y="2080" width="1430" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
-<text x="1074" y="2105" text-anchor="start">u_legacy_wdt_apb_err -&gt; u_legacy_wdt_csr: w_apb_err</text>
+<text x="1074" y="2105" text-anchor="start">u_vlsit_wdt_apb_err -&gt; u_vlsit_wdt_csr: w_apb_err</text>
 <rect x="100" y="2116" width="90" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
 <text x="104" y="2141" text-anchor="start">INT</text>
 <rect x="190" y="2116" width="300" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>

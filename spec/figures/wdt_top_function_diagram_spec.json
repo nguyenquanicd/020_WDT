@@ -11,22 +11,22 @@
   "top": {
     "frame_label": [
       "WDT TOP",
-      "(m_legacy_wdt_top)"
+      "(m_vlsit_wdt_top)"
     ],
     "block_label": [
       "WDT TOP",
-      "(m_legacy_wdt_top)"
+      "(m_vlsit_wdt_top)"
     ],
     "block_row": [
-      "m_legacy_wdt_top",
+      "m_vlsit_wdt_top",
       "APB error, CSR and watchdog-core integration.",
-      "rtl/m_legacy_wdt_top.sv"
+      "rtl/m_vlsit_wdt_top.sv"
     ]
   },
   "frame_row": [
-    "m_legacy_wdt_top frame",
+    "m_vlsit_wdt_top frame",
     "Functional partition of the existing WDT top module.",
-    "rtl/m_legacy_wdt_top.sv"
+    "rtl/m_vlsit_wdt_top.sv"
   ],
   "frame_interfaces": [
     "APBI",
@@ -43,41 +43,41 @@
     {
       "key": "err",
       "label": [
-        "u_legacy_wdt_apb_err",
-        "(m_legacy_wdt_apb_err)"
+        "u_vlsit_wdt_apb_err",
+        "(m_vlsit_wdt_apb_err)"
       ],
       "width": 280,
       "row": 0,
       "col": 0,
-      "row_name": "u_legacy_wdt_apb_err (m_legacy_wdt_apb_err)",
+      "row_name": "u_vlsit_wdt_apb_err (m_vlsit_wdt_apb_err)",
       "function": "Checks local APB address alignment/range and rejects unsupported RESDIV values.",
-      "source": "rtl/m_legacy_wdt_apb_err.sv"
+      "source": "rtl/m_vlsit_wdt_apb_err.sv"
     },
     {
       "key": "csr",
       "label": [
-        "u_legacy_wdt_csr",
-        "(m_legacy_wdt_csr)"
+        "u_vlsit_wdt_csr",
+        "(m_vlsit_wdt_csr)"
       ],
       "width": 220,
       "row": 1,
       "col": 0,
-      "row_name": "u_legacy_wdt_csr (m_legacy_wdt_csr)",
+      "row_name": "u_vlsit_wdt_csr (m_vlsit_wdt_csr)",
       "function": "Captures APB transfers, synchronizes requests/acknowledgements, and holds WDT control/status registers.",
-      "source": "rtl/m_legacy_wdt_csr.sv"
+      "source": "rtl/m_vlsit_wdt_csr.sv"
     },
     {
       "key": "core",
       "label": [
-        "u_legacy_wdt_core",
-        "(m_legacy_wdt_core)"
+        "u_vlsit_wdt_core",
+        "(m_vlsit_wdt_core)"
       ],
       "width": 220,
       "row": 2,
       "col": 0,
-      "row_name": "u_legacy_wdt_core (m_legacy_wdt_core)",
+      "row_name": "u_vlsit_wdt_core (m_vlsit_wdt_core)",
       "function": "Counts down, records timeout state, raises interrupt and generates the reset pulse.",
-      "source": "rtl/m_legacy_wdt_core.sv"
+      "source": "rtl/m_vlsit_wdt_core.sv"
     }
   ],
   "connectors": [
@@ -217,8 +217,8 @@
       "id": "ERR",
       "name": "APB error indication",
       "category": "custom",
-      "active": "m_legacy_wdt_apb_err -> m_legacy_wdt_csr",
-      "signals": "u_legacy_wdt_apb_err -> u_legacy_wdt_csr: w_apb_err"
+      "active": "m_vlsit_wdt_apb_err -> m_vlsit_wdt_csr",
+      "signals": "u_vlsit_wdt_apb_err -> u_vlsit_wdt_csr: w_apb_err"
     },
     {
       "id": "APBO",

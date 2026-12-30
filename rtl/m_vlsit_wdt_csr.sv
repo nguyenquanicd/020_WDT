@@ -1,38 +1,10 @@
 `timescale 1ns/1ps
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary 
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 20 Oct 2026
-// Description     : 
-//    - Detailed description of the module's functionality.
-//    - This is a AXi-APB bridge supports the full AXI4 and APB4.
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version    Author           Description
-// 2026-10-20   1.0        Hoang            Initial creation.
-// 2026-11-07   1.1        Hoang            WD_CNT_CTRL: add CNT_EN [2],
-//                                          DBGEN moved to [3], RESDIV to [7:4].
-//
-// This section is not intended for routine updates or minor design changes. 
-// A new version is strictly reserved for major architectural shifts 
-// that require software modifications across different chip generations.
-//------------------------------------------------------------------------------
-//Partner
-//--------------------------------------
-//--------------------------------------------------------------------
-// Project: APB-CSR-Generator
-// Generator: hoangdlm2
-// Date and time: 2026-10-20 08:35:48.063589
-// Module: m_vlsit_wdt_csr
-// Function: Control & Status register via APB interface
-// Page: VLSI Technology
-//--------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_csr
+// Description : - Detailed description of the module's functionality.
+//               - This is a AXi-APB bridge supports the full AXI4 and APB4.
+
 module m_vlsit_wdt_csr # (
   localparam PARA_VERSION_OFFSET = 16'h0000,
   localparam PARA_WD_CNT_LD_OFFSET = 16'h1004,

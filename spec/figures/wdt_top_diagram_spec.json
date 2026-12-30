@@ -11,22 +11,22 @@
   "top": {
     "frame_label": [
       "WDT",
-      "(m_legacy_wdt_wrap)"
+      "(m_vlsit_wdt_wrap)"
     ],
     "block_label": [
       "WDT",
-      "(m_legacy_wdt_wrap)"
+      "(m_vlsit_wdt_wrap)"
     ],
     "block_row": [
-      "m_legacy_wdt_wrap",
+      "m_vlsit_wdt_wrap",
       "External wrapper and fixed WDT configuration.",
-      "rtl/m_legacy_wdt_wrap.sv"
+      "rtl/m_vlsit_wdt_wrap.sv"
     ]
   },
   "frame_row": [
-    "m_legacy_wdt_wrap frame",
+    "m_vlsit_wdt_wrap frame",
     "Top-level WDT integration boundary. It contains one fixed-configuration top module.",
-    "rtl/m_legacy_wdt_wrap.sv"
+    "rtl/m_vlsit_wdt_wrap.sv"
   ],
   "frame_interfaces": [
     "APBI",
@@ -40,15 +40,15 @@
     {
       "key": "top",
       "label": [
-        "u_legacy_wdt_top",
-        "(m_legacy_wdt_top)"
+        "u_vlsit_wdt_top",
+        "(m_vlsit_wdt_top)"
       ],
       "width": 200,
       "row": 0,
       "col": 0,
-      "row_name": "u_legacy_wdt_top (m_legacy_wdt_top)",
+      "row_name": "u_vlsit_wdt_top (m_vlsit_wdt_top)",
       "function": "Integrates APB error detection, the asynchronous CSR path, and watchdog timeout/reset logic.",
-      "source": "rtl/m_legacy_wdt_top.sv"
+      "source": "rtl/m_vlsit_wdt_top.sv"
     }
   ],
   "connectors": [],

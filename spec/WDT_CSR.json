@@ -1,5 +1,5 @@
 {
-  "module": "m_legacy_wdt_csr",
+  "module": "m_vlsit_wdt_csr",
   "prefix": "wd",
   "async": 1,
   "event_sideband": 1,

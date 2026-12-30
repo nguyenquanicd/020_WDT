@@ -8,7 +8,7 @@
         <mxCell id="i1__2" value="" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;strokeWidth=2;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=4;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="32" vlsit_library_cell="2" vlsit_library_instance="i1">
           <mxGeometry x="550" y="390" width="300" height="240" as="geometry" />
         </mxCell>
-        <mxCell id="i2__2" value="u_legacy_wdt_top&lt;br&gt;(m_legacy_wdt_top)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;strokeWidth=2;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=4;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="32" vlsit_library_cell="2" vlsit_library_instance="i2">
+        <mxCell id="i2__2" value="u_vlsit_wdt_top&lt;br&gt;(m_vlsit_wdt_top)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;strokeWidth=2;fontColor=#000000;strokeColor=#000000;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=4;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="32" vlsit_library_cell="2" vlsit_library_instance="i2">
           <mxGeometry x="600" y="500" width="200" height="80" as="geometry" />
         </mxCell>
         <mxCell id="i11__2" value="RSTO&lt;br&gt;reset pulse" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#000000;spacing=2;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="0" vlsit_library_cell="2" vlsit_library_instance="i11">
@@ -17,7 +17,7 @@
         <mxCell id="i13__2" value="INT&lt;br&gt;interrupt" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#000000;spacing=2;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="0" vlsit_library_cell="2" vlsit_library_instance="i13">
           <mxGeometry x="1020" y="515" width="110" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="i15__2" value="WDT&lt;br&gt;(m_legacy_wdt_wrap)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#000000;spacing=2;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="0" vlsit_library_cell="2" vlsit_library_instance="i15">
+        <mxCell id="i15__2" value="WDT&lt;br&gt;(m_vlsit_wdt_wrap)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#000000;spacing=2;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="0" vlsit_library_cell="2" vlsit_library_instance="i15">
           <mxGeometry x="652" y="410" width="180" height="50" as="geometry" />
         </mxCell>
         <mxCell id="i18__2" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=18;fontColor=#000000;spacing=2;" vertex="1" parent="1" vlsit_library_sha256="D1631ACF98A920526B235E8970FEDDC9305EA2F0D6A35C6529CD220D62AFABB6" vlsit_library_entry="0" vlsit_library_cell="2" vlsit_library_instance="i18">
@@ -70,7 +70,7 @@
         <mxCell id="i16__r1" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;strokeColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__t" vlsit_native_table="1">
           <mxGeometry y="76" width="2400" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="i16__r1__c0" value="m_legacy_wdt_wrap frame" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r1" vlsit_native_table="1">
+        <mxCell id="i16__r1__c0" value="m_vlsit_wdt_wrap frame" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r1" vlsit_native_table="1">
           <mxGeometry x="0" width="330" height="36" as="geometry">
             <mxRectangle width="330" height="36" as="alternateBounds" />
           </mxGeometry>
@@ -80,7 +80,7 @@
             <mxRectangle width="1480" height="36" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="i16__r1__c2" value="rtl/m_legacy_wdt_wrap.sv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r1" vlsit_native_table="1">
+        <mxCell id="i16__r1__c2" value="rtl/m_vlsit_wdt_wrap.sv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r1" vlsit_native_table="1">
           <mxGeometry x="1810" width="230" height="36" as="geometry">
             <mxRectangle width="230" height="36" as="alternateBounds" />
           </mxGeometry>
@@ -93,7 +93,7 @@
         <mxCell id="i16__r2" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;strokeColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__t" vlsit_native_table="1">
           <mxGeometry y="112" width="2400" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="i16__r2__c0" value="u_legacy_wdt_top (m_legacy_wdt_top)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r2" vlsit_native_table="1">
+        <mxCell id="i16__r2__c0" value="u_vlsit_wdt_top (m_vlsit_wdt_top)" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r2" vlsit_native_table="1">
           <mxGeometry x="0" width="330" height="36" as="geometry">
             <mxRectangle width="330" height="36" as="alternateBounds" />
           </mxGeometry>
@@ -103,7 +103,7 @@
             <mxRectangle width="1480" height="36" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="i16__r2__c2" value="rtl/m_legacy_wdt_top.sv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r2" vlsit_native_table="1">
+        <mxCell id="i16__r2__c2" value="rtl/m_vlsit_wdt_top.sv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;fillColor=none;strokeColor=#000000;strokeWidth=1;overflow=hidden;pointerEvents=1;align=left;verticalAlign=middle;spacing=4;fontSize=18;fontColor=#000000;" vertex="1" parent="i16__r2" vlsit_native_table="1">
           <mxGeometry x="1810" width="230" height="36" as="geometry">
             <mxRectangle width="230" height="36" as="alternateBounds" />
           </mxGeometry>

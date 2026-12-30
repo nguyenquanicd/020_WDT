@@ -1,35 +1,11 @@
 `timescale 1ns/1ps
 
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 2026-09-30
-// Description     :
-//   - TOP Module for WDT. It includes instantiation of:
-//      + m_vlsit_wdt_csr.sv
-//      + m_vlsit_wdt_core.sv
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version         Author           Description
-// 2026-10-03   1.0             Hoang            Initial creation
-// 2026-10-15   1.1             Hoang            2FF, APB interface, 
-//						                         APB interface sync, 
-//						                         separate CSR, WDT core
-// 2026-10-20   1.2             Hoang            Delete m_vlsit_wdt_apb.sv + 
-//                                               m_vlsit_wdt_cdc.sv. 
-//                                               m_vlsit_wdt_csr.sv now contains
-//                                               APB slave + async CSR
-// 2026-11-07   1.3             Hoang            CNT_EN (counter enable) split
-//                                               from INTEN; RESDIV drives the
-//                                               reset pulse length
-//------------------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_top
+// Description : - TOP Module for WDT. It includes instantiation of:
+//               + m_vlsit_wdt_csr.sv
+//               + m_vlsit_wdt_core.sv
 
 module m_vlsit_wdt_top #(
     parameter int PARA_APB_ADDR_WIDTH = 16,     // fixed by the generated CSR

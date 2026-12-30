@@ -11,22 +11,22 @@
   "top": {
     "frame_label": [
       "WDT CORE",
-      "(m_legacy_wdt_core)"
+      "(m_vlsit_wdt_core)"
     ],
     "block_label": [
       "WDT CORE",
-      "(m_legacy_wdt_core)"
+      "(m_vlsit_wdt_core)"
     ],
     "block_row": [
-      "m_legacy_wdt_core",
+      "m_vlsit_wdt_core",
       "Watchdog counter, interrupt/reset logic, and pulse generation.",
-      "rtl/m_legacy_wdt_core.sv"
+      "rtl/m_vlsit_wdt_core.sv"
     ]
   },
   "frame_row": [
-    "m_legacy_wdt_core frame",
+    "m_vlsit_wdt_core frame",
     "Three existing watchdog-core modules connected in the WDT clock domain.",
-    "rtl/m_legacy_wdt_core.sv"
+    "rtl/m_vlsit_wdt_core.sv"
   ],
   "frame_interfaces": [
     "CFG",
@@ -44,41 +44,41 @@
     {
       "key": "cnt",
       "label": [
-        "u_legacy_wdt_counter",
-        "(m_legacy_wdt_counter)"
+        "u_vlsit_wdt_counter",
+        "(m_vlsit_wdt_counter)"
       ],
       "width": 280,
       "row": 0,
       "col": 0,
-      "row_name": "u_legacy_wdt_counter (m_legacy_wdt_counter)",
+      "row_name": "u_vlsit_wdt_counter (m_vlsit_wdt_counter)",
       "function": "Loads, holds, decrements, and reloads the 32-bit counter.",
-      "source": "rtl/m_legacy_wdt_counter.sv"
+      "source": "rtl/m_vlsit_wdt_counter.sv"
     },
     {
       "key": "int",
       "label": [
-        "u_legacy_wdt_int_rst",
-        "(m_legacy_wdt_int_rst)"
+        "u_vlsit_wdt_int_rst",
+        "(m_vlsit_wdt_int_rst)"
       ],
       "width": 280,
       "row": 1,
       "col": 0,
-      "row_name": "u_legacy_wdt_int_rst (m_legacy_wdt_int_rst)",
+      "row_name": "u_vlsit_wdt_int_rst (m_vlsit_wdt_int_rst)",
       "function": "Tracks first timeout, masks interrupt output, and issues the second-timeout reset request.",
-      "source": "rtl/m_legacy_wdt_int_rst.sv"
+      "source": "rtl/m_vlsit_wdt_int_rst.sv"
     },
     {
       "key": "pulse",
       "label": [
-        "u_legacy_wdt_rst_pulse",
-        "(m_legacy_wdt_rst_pulse)"
+        "u_vlsit_wdt_rst_pulse",
+        "(m_vlsit_wdt_rst_pulse)"
       ],
       "width": 280,
       "row": 2,
       "col": 0,
-      "row_name": "u_legacy_wdt_rst_pulse (m_legacy_wdt_rst_pulse)",
+      "row_name": "u_vlsit_wdt_rst_pulse (m_vlsit_wdt_rst_pulse)",
       "function": "Converts reset request and RESDIV into a 2^RESDIV-cycle active-high pulse.",
-      "source": "rtl/m_legacy_wdt_rst_pulse.sv"
+      "source": "rtl/m_vlsit_wdt_rst_pulse.sv"
     }
   ],
   "connectors": [
@@ -222,21 +222,21 @@
       "name": "Watchdog interrupt",
       "category": "interrupt",
       "active": "int/reset logic -> parent",
-      "signals": "m_legacy_wdt_int_rst -> parent: o_int_wdog"
+      "signals": "m_vlsit_wdt_int_rst -> parent: o_int_wdog"
     },
     {
       "id": "RSTQ",
       "name": "Reset request",
       "category": "reset",
       "active": "int/reset logic -> pulse generator",
-      "signals": "m_legacy_wdt_int_rst -> m_legacy_wdt_rst_pulse: o_rst_set / i_rst_set"
+      "signals": "m_vlsit_wdt_int_rst -> m_vlsit_wdt_rst_pulse: o_rst_set / i_rst_set"
     },
     {
       "id": "RSET",
       "name": "Watchdog reset pulse",
       "category": "reset",
       "active": "pulse generator -> parent",
-      "signals": "m_legacy_wdt_rst_pulse -> parent: o_wdogres"
+      "signals": "m_vlsit_wdt_rst_pulse -> parent: o_wdogres"
     },
     {
       "id": "CR1",

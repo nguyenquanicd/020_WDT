@@ -1,28 +1,9 @@
 `timescale 1ns/1ps
 
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 2026-10-10
-// Description     :
-//   - WATCHDOG COUNTER (wdogclk domain)
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version         Author           Description
-// 2026-10-10   1.0             Hoang            Initial creation
-// 2026-10-15   1.1             Hoang            Added i_cnt_stop: counter is
-//                                               halted when interrupt occurs.
-//                                               Instance inside m_vlsit_wdt_core
-// 2026-11-07   1.4             Hoang            Counter enabled by i_cnt_en
-//                                               (CNT_EN) instead of i_inten
-//------------------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_counter
+// Description : - WATCHDOG COUNTER (wdogclk domain)
 
 module m_vlsit_wdt_counter #(
     parameter int PARA_WD_DATA_WIDTH  = 32

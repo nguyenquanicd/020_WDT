@@ -1,6 +1,6 @@
 ---
 document_type: asic_ip_design_specification
-document_id: "LEGACY-WDT-SPEC"
+document_id: "VLSIT-WDT-SPEC"
 title: "WDT Hardware Design Specification"
 ip_name: "WDT"
 version: "2.0"
@@ -57,7 +57,7 @@ The target changes are specified here for a later RTL update. No current RTL sou
 | Item | Specification |
 |---|---|
 | Target SoC / product class | Assumed embedded controller with APB control plane and low-frequency WDT clock; exact product not supplied |
-| Technology / library | ASIC standard cells; signoff DFF binding uses LEGACY_SIGNOFF and SC7P5T_DFFRQX4_CSC20L |
+| Technology / library | ASIC standard cells; signoff DFF binding uses VLSIT_SIGNOFF and SC7P5T_DFFRQX4_CSC20L |
 | Workload | Software configures, enables, services, reads status and clears first-timeout state |
 | Security | No external PPROT; i_wdt_other_unlock gates writes after synchronization |
 | Dependencies | APB requester, independent APB/WDT clocks, coordinated reset control, WDT clock source and signoff DFF library |
@@ -95,8 +95,8 @@ This is an engineering assumption, not a confirmed deployment. The CMS32F030x ve
 
 | Ref ID | Document / revision | Clauses | Notes |
 |---|---|---|---|
-| REF-001 | Arm AMBA APB Protocol Specification IHI 0024 Issue D; APB4 feature set is Issue C | §§3.1–3.4; Appendix A | Protocol authority; APB5-only additions excluded. Local copy: C:/Users/PC/.codex/skills/vlsit-asic-ip-microspec/reference/md_doc/vlsit_apb_amba_apb_ihi0024d.md |
-| REF-002 | Supplied LEGACY_CDC_WDT_Hardware_Design_Specification_v1.2.docx.pdf | §§2, 4–9 | Legacy intent; superseded by RTL on conflicts; confidential source not reproduced |
+| REF-001 | Arm AMBA APB Protocol Specification IHI 0024 Issue D; APB4 feature set is Issue C | §§3.1–3.4; Appendix A | Protocol authority; APB5-only additions excluded. Local copy: tools/.codex/skills/vlsit-asic-ip-microspec/reference/md_doc/vlsit_apb_amba_apb_ihi0024d.md |
+| REF-002 | Supplied legacy WDT design specification v1.2 | §§2, 4–9 | Legacy intent; superseded by RTL on conflicts; confidential source not reproduced |
 | REF-003 | WDT_RTL_Naming_Rule.md v1.0, this directory | Entire file | User-selected rule derived from this RTL |
 | REF-004 | IEEE 1800-2017 SystemVerilog | Synthesizable subset | Language reference |
 | REF-005 | WDT_CSR.xlsx, this directory | Configuration/register sheets | Normalized map; not a replacement for custom legacy CSR RTL |
@@ -172,9 +172,9 @@ The supplied hierarchy shown in the diagrams is the as-built RTL baseline. For t
 
 ### 5.2 Block diagram
 
-![Functional hierarchy of m_legacy_wdt_top, showing each supplied RTL module](figures/wdt_top_function_diagram.svg)
+![Functional hierarchy of m_vlsit_wdt_top, showing each supplied RTL module](figures/wdt_top_function_diagram.svg)
 
-*Figure 5-1. Functional hierarchy of m_legacy_wdt_top, showing each supplied RTL module. Source: `figures/wdt_top_function_diagram.drawio` (draw.io, VLSIT library, drawn by `vlsit_spec_diagram.py`). The frame is the top module, the blocks are its instances, each connector is one interface with its mnemonic, and the two tables under the diagram in the source file describe the blocks and the interfaces.*
+*Figure 5-1. Functional hierarchy of m_vlsit_wdt_top, showing each supplied RTL module. Source: `figures/wdt_top_function_diagram.drawio` (draw.io, VLSIT library, drawn by `vlsit_spec_diagram.py`). The frame is the top module, the blocks are its instances, each connector is one interface with its mnemonic, and the two tables under the diagram in the source file describe the blocks and the interfaces.*
 
 ### 5.3 Diagram notes
 
@@ -302,13 +302,13 @@ The user approved the updated set on 2026-11-14. WF-005 through WF-010 illustrat
 | Sheet | `ASYNC_CSR` |
 | Clock model | Asynchronous CSR: APB `i_wdt_pclk`; register/core `i_wdt_clk` |
 | Profile | APB, 32-bit data, 16-bit local address, full-word writes |
-| Workbook module | `m_legacy_wdt_csr` (custom WDT naming rule) |
+| Workbook module | `m_vlsit_wdt_csr` (custom WDT naming rule) |
 | CSR RTL generator | APB-CSR-Generator v3.5 in the current local repository; recheck at RTL generation |
 | `PARA_ASYNCHRONOUS` | 1 in the WDT wrapper; APB `i_wdt_pclk`, register/core `i_wdt_clk` |
 | Register prefix | `wd` |
 | IRQ register group | `wd_irq_en`, `wd_irq_raw`, `wd_irq_sts` (masked status), `wd_irq_inj`; matching `timeout` field at bit 0 |
 
-The workbook and JSON define the **target** register model, not the existing CSR RTL. The module name follows the custom WDT `m_legacy_` naming rule; the microspec workbook utility’s default module-prefix check is checked manually for this project. The conventional register suffix `_sts` names the masked status register. `wd_irq_raw.timeout` is `w1c`; the three corresponding fields use `rw`, `ro`, and `rw` access respectively. Software clears a real timeout cause by W1C, which also services the watchdog. The separate `WD_INT_CLR` register is removed from the target map.
+The workbook and JSON define the **target** register model, not the existing CSR RTL. The module name follows the custom WDT `m_vlsit_` naming rule; the microspec workbook utility’s default module-prefix check is checked manually for this project. The conventional register suffix `_sts` names the masked status register. `wd_irq_raw.timeout` is `w1c`; the three corresponding fields use `rw`, `ro`, and `rw` access respectively. Software clears a real timeout cause by W1C, which also services the watchdog. The separate `WD_INT_CLR` register is removed from the target map.
 
 
 ### 11.2 Software programming and use flow
@@ -429,20 +429,20 @@ WDT_RTL_Naming_Rule.md v1.0 is the naming authority. It records supplied convent
 
 | Module | Parent instance | Function | Source |
 |---|---|---|---|
-| m_legacy_wdt_wrap | Design top | External wrapper and fixed configuration | rtl/m_legacy_wdt_wrap.sv |
-| m_legacy_wdt_top | u_legacy_wdt_top | APB error, CSR and core integration | rtl/m_legacy_wdt_top.sv |
-| m_legacy_wdt_apb_err | u_legacy_wdt_apb_err | Alignment/address/RESDIV errors | rtl/m_legacy_wdt_apb_err.sv |
-| m_legacy_wdt_csr | u_legacy_wdt_csr | APB CSR and req/ack CDC | rtl/m_legacy_wdt_csr.sv |
-| m_legacy_wdt_core | u_legacy_wdt_core | Counter and timeout/reset integration | rtl/m_legacy_wdt_core.sv |
-| m_legacy_wdt_counter | core/u_legacy_wdt_counter | Down-counter | rtl/m_legacy_wdt_counter.sv |
-| m_legacy_wdt_int_rst | core/u_legacy_wdt_int_rst | Timeout, interrupt and reset request | rtl/m_legacy_wdt_int_rst.sv |
-| m_legacy_wdt_rst_pulse | core/u_legacy_wdt_rst_pulse | Programmable reset pulse | rtl/m_legacy_wdt_rst_pulse.sv |
-| m_legacy_lib_sync_rising_edge_async_reset_n | Five instances in CSR; two stages each | Synchronizes unlock, requests, acknowledgements | rtl/m_legacy_lib_sync_rising_edge_async_reset_n.sv |
-| m_legacy_lib_dff_rising_edge_async_reset_n | u_sync_0/u_sync_1 per synchronizer | Behavioral or signoff DFF wrapper | rtl/m_legacy_lib_dff_rising_edge_async_reset_n.sv |
+| m_vlsit_wdt_wrap | Design top | External wrapper and fixed configuration | rtl/m_vlsit_wdt_wrap.sv |
+| m_vlsit_wdt_top | u_vlsit_wdt_top | APB error, CSR and core integration | rtl/m_vlsit_wdt_top.sv |
+| m_vlsit_wdt_apb_err | u_vlsit_wdt_apb_err | Alignment/address/RESDIV errors | rtl/m_vlsit_wdt_apb_err.sv |
+| m_vlsit_wdt_csr | u_vlsit_wdt_csr | APB CSR and req/ack CDC | rtl/m_vlsit_wdt_csr.sv |
+| m_vlsit_wdt_core | u_vlsit_wdt_core | Counter and timeout/reset integration | rtl/m_vlsit_wdt_core.sv |
+| m_vlsit_wdt_counter | core/u_vlsit_wdt_counter | Down-counter | rtl/m_vlsit_wdt_counter.sv |
+| m_vlsit_wdt_int_rst | core/u_vlsit_wdt_int_rst | Timeout, interrupt and reset request | rtl/m_vlsit_wdt_int_rst.sv |
+| m_vlsit_wdt_rst_pulse | core/u_vlsit_wdt_rst_pulse | Programmable reset pulse | rtl/m_vlsit_wdt_rst_pulse.sv |
+| m_vlsit_lib_sync_rising_edge_async_reset_n | Five instances in CSR; two stages each | Synchronizes unlock, requests, acknowledgements | rtl/m_vlsit_lib_sync_rising_edge_async_reset_n.sv |
+| m_vlsit_lib_dff_rising_edge_async_reset_n | u_sync_0/u_sync_1 per synchronizer | Behavioral or signoff DFF wrapper | rtl/m_vlsit_lib_dff_rising_edge_async_reset_n.sv |
 
 ### 14.3 Synthesis observations
 
-LEGACY_SIGNOFF selects a technology DFF; otherwise a behavioral DFF is used. Widths/address constants are fixed by wrapper and decoder. CDC and reset constraints require library-aware CDC/RDC review. No SDC, library release or scan replacement data was supplied.
+VLSIT_SIGNOFF selects a technology DFF; otherwise a behavioral DFF is used. Widths/address constants are fixed by wrapper and decoder. CDC and reset constraints require library-aware CDC/RDC review. No SDC, library release or scan replacement data was supplied.
 
 ### 14.4 RTL changes required for the target
 
@@ -591,6 +591,6 @@ Open TBD items: actual `i_wdt_clk` frequency, APB clock frequency/ratio, scan su
 The section structure follows the VLSIT ASIC IP Microarchitecture Specification template.
 
 1. Arm, AMBA APB Protocol Specification IHI 0024 Issue D; APB4 is Issue C feature set. See REF-001.
-2. [original rights holder], supplied confidential WDT HDS v1.2; used only for comparison with RTL.
+2. VLSIT Telecom, supplied confidential WDT HDS v1.2; used only for comparison with RTL.
 3. CMS32F030x User Manual V1.53 §3.2. Chinese vendor source reviewed for a concrete 40 kHz, 32-bit WDT comparator. Confidence is high for that device only. See REF-006.
 4. OpenTitan AON Timer Technical Specification 2.1.0 and programmer guide. Comparison includes 32-bit WDOG, bark/bite thresholds, write lock and firmware sequence; clocks/register architecture differ. Confidence is high for documented OpenTitan behavior. See REF-007.

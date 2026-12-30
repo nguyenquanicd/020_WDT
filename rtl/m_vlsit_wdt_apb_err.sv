@@ -1,26 +1,12 @@
 `timescale 1ns/1ps
 
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 2026-11-10
-// Description     :
-//     - APB ERROR ASSERTION CONDITIONS:
-//     + out-of-range address.
-//     + misaligned address.
-//     + reserved resdiv values 
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version         Author           Description
-// 2026-11-10   1.0             Hoang            Initial creation
-//------------------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_apb_err
+// Description : - APB ERROR ASSERTION CONDITIONS:
+//               + out-of-range address.
+//               + misaligned address.
+//               + reserved resdiv values
 
 module m_vlsit_wdt_apb_err #(
     parameter int PARA_APB_ADDR_WIDTH = 16,

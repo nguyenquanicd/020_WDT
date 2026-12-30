@@ -1,28 +1,14 @@
 `timescale 1ns/1ps
 
-//------------------------------------------------------------------------------
-// Copyright (c) 2026 [original rights holder]. All rights reserved.
-//
-// This RTL source code and the associated design are the proprietary
-// and confidential information of [original rights holder].
-// Any unauthorized use, reproduction, or disclosure is strictly prohibited.
-//------------------------------------------------------------------------------
-// Author          : Do Luong Minh Hoang
-// Email           : [contact removed]
-// Created Date    : 2026-11-07
-// Description     :
-//   - PROGRAMMABLE RESET PULSE LENGTH (wdogclk domain)
-//   - On a reset request strobe (i_rst_set) from m_vlsit_wdt_int_rst, drives
-//     o_wdogres high for 2^RESDIV wdogclk cycles:
-//        RESDIV 4'b0000 - 4'b1000 : len = 1, 2, 4, ..., 256
-//        RESDIV 4'b1001 - 4'b1111 : reserved, saturates to len = 256
-//   - Instance inside m_vlsit_wdt_core
-//
-// Evolution History:
-// -----------------------------------------------------------------------------
-// Date         Version         Author           Description
-// 2026-11-07   1.0             Hoang            Initial creation
-//------------------------------------------------------------------------------
+// Project     : VLSIT_OPEN_IP_CORE
+// Author      : VLSI Technology (VLSIT)
+// Module      : m_vlsit_wdt_rst_pulse
+// Description : - PROGRAMMABLE RESET PULSE LENGTH (wdogclk domain)
+//               - On a reset request strobe (i_rst_set) from m_vlsit_wdt_int_rst, drives
+//               o_wdogres high for 2^RESDIV wdogclk cycles:
+//               RESDIV 4'b0000 - 4'b1000 : len = 1, 2, 4, ..., 256
+//               RESDIV 4'b1001 - 4'b1111 : reserved, saturates to len = 256
+//               - Instance inside m_vlsit_wdt_core
 
 module m_vlsit_wdt_rst_pulse #(
     parameter int PARA_RESDIV_WIDTH  = 4
